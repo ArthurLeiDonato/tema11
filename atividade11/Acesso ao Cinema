@@ -1,0 +1,8 @@
+
+idade = int(input("Digite sua idade: "))
+tem_cupom = (input("carteirinha de estudante? (s/n): "))
+
+if idade >= 12 and tem_cupom == "s":
+    print("Entrada permitida com meia-entrada!")
+else:
+    print("Entrada permitida somente com ingresso inteiro")
